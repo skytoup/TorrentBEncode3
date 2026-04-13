@@ -24,7 +24,7 @@ setup_kwargs = {
     'long_description_content_type': 'text/markdown',
     'url': 'http://github.com/skytoup/torrent-bencode3',
     'tests_require': [
-        'pytest==5.2.4',
+        'pytest==9.0.3',
         'tox==3.14.1',
     ],
     'keywords': ['torrent', 'bencode', 'encode', 'decode'],
